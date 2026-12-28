@@ -1,0 +1,829 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>P.D.S.L. Rishitha | Portfolio</title>
+  <meta
+    name="description"
+    content="Personal portfolio of P.D.S.L. Rishitha from Tanuku, Andhra Pradesh — beginner programmer learning C and Python."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Skip link for accessibility -->
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- Header & Navigation -->
+  <header class="header" id="header">
+    <nav class="nav container" aria-label="Primary navigation">
+      <a href="#home" class="logo" aria-label="P.D.S.L. Rishitha Home">
+        <span class="logo-mark">R</span>
+        <span class="logo-text">Rishitha<span class="accent">.</span></span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#certifications" class="nav-link">Certifications</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#journey" class="nav-link">Learning</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button
+          class="icon-btn"
+          id="themeToggle"
+          type="button"
+          aria-label="Toggle dark mode"
+          title="Toggle color theme"
+        >
+          <svg class="sun-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="moon-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+
+        <button
+          class="icon-btn menu-toggle"
+          id="menuToggle"
+          type="button"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="navLinks"
+        >
+          <span class="hamburger" aria-hidden="true"></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- Hero Section -->
+    <section class="hero section" id="home">
+      <div class="hero-bg-glow" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="location-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Tanuku, Andhra Pradesh</span>
+          </div>
+
+          <p class="hero-greeting">Hello, I'm</p>
+          <h1 class="hero-title">P.D.S.L.<br />Rishitha<span class="accent">.</span></h1>
+
+          <p class="hero-subtitle" aria-live="polite">
+            <span id="typedText">Aspiring Programmer</span><span class="cursor" aria-hidden="true">|</span>
+          </p>
+
+          <p class="hero-description">
+            Starting my journey in software programming with a strong focus on core fundamentals in
+            <strong>C</strong> and <strong>Python</strong>. Eager to learn, practice problem solving,
+            and grow step by step.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#contact" class="btn btn-primary">
+              <span>Get in Touch</span>
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7"></path>
+              </svg>
+            </a>
+            <a href="#skills" class="btn btn-secondary">Explore Skills</a>
+          </div>
+        </div>
+
+        <!-- Interactive Code Card -->
+        <div class="hero-visual reveal" data-delay="120">
+          <div class="code-card">
+            <div class="code-card-header">
+              <div class="window-dots" aria-hidden="true">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+              </div>
+              <div class="code-tabs" role="tablist" aria-label="Profile code language">
+                <button class="code-tab active" role="tab" aria-selected="true" data-lang="python" type="button">profile.py</button>
+                <button class="code-tab" role="tab" aria-selected="false" data-lang="c" type="button">profile.c</button>
+              </div>
+              <button class="copy-code-btn" id="copyCodeBtn" type="button" title="Copy code snippet" aria-label="Copy code snippet">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect>
+                  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path>
+                </svg>
+              </button>
+            </div>
+            <pre class="code-body"><code id="codeDisplay"></code></pre>
+            <div class="code-card-footer">
+              <span id="codeStatus">Python &bull; Beginner</span>
+              <span>UTF-8</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">About Me</span>
+          <h2 class="section-title">Building strong programming foundations</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p>
+              I am <strong>P.D.S.L. Rishitha</strong>, based in <strong>Tanuku, Andhra Pradesh</strong>.
+              I am currently exploring the world of programming and taking my first steps with
+              <strong>C</strong> and <strong>Python</strong>.
+            </p>
+            <p>
+              Right now, my main goal is to understand how programs think — mastering logic, clean
+              syntax, and step-by-step problem solving so I can steadily move on to larger projects
+              in the future.
+            </p>
+            <div class="about-highlights">
+              <div class="highlight-item">
+                <span class="highlight-number">02</span>
+                <span class="highlight-label">Languages in Progress</span>
+              </div>
+              <div class="highlight-item">
+                <span class="highlight-number">100%</span>
+                <span class="highlight-label">Eager to Learn</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="info-grid reveal" data-delay="100">
+            <div class="info-card">
+              <div>
+                <span class="info-label">Full Name</span>
+                <span class="info-value">P.D.S.L. Rishitha</span>
+              </div>
+            </div>
+
+            <div class="info-card">
+              <div>
+                <span class="info-label">Location</span>
+                <span class="info-value">Tanuku, Andhra Pradesh</span>
+              </div>
+            </div>
+
+            <div class="info-card copyable" data-copy="pasumarthirishitha@gmail.com" role="button" tabindex="0" aria-label="Copy email address">
+              <div>
+                <span class="info-label">Email</span>
+                <span class="info-value break-all">pasumarthirishitha@gmail.com</span>
+              </div>
+              <span class="copy-hint">Copy</span>
+            </div>
+
+            <div class="info-card copyable" data-copy="9848987179" role="button" tabindex="0" aria-label="Copy phone number">
+              <div>
+                <span class="info-label">Phone</span>
+                <span class="info-value">+91 9848987179</span>
+              </div>
+              <span class="copy-hint">Copy</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section skills" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Technical Skills</span>
+          <h2 class="section-title">Programming languages I'm learning</h2>
+          <p class="section-desc">
+            Honest snapshot of my current technical skill set — actively practicing and improving every day.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <!-- C Programming -->
+          <article class="skill-card reveal">
+            <div class="skill-card-top">
+              <div class="skill-badge c-badge" aria-hidden="true">C</div>
+              <div>
+                <h3 class="skill-name">C Programming</h3>
+                <span class="level-tag">Beginner</span>
+              </div>
+            </div>
+            <p class="skill-summary">
+              Learning core procedural programming concepts, structured logic, and how memory and
+              control flow work under the hood.
+            </p>
+            <div class="progress-wrapper">
+              <div class="progress-meta">
+                <span>Current Stage</span>
+                <span class="progress-text">Foundations</span>
+              </div>
+              <div class="progress-track" role="progressbar" aria-valuenow="35" aria-valuemin="0" aria-valuemax="100" aria-label="C Programming beginner progress">
+                <div class="progress-fill" data-width="35%"></div>
+              </div>
+            </div>
+            <ul class="topic-list" aria-label="C programming focus areas">
+              <li>Variables &amp; Data Types</li>
+              <li>Operators</li>
+              <li>Conditional Statements</li>
+              <li>Loops</li>
+              <li>Functions</li>
+            </ul>
+          </article>
+
+          <!-- Python -->
+          <article class="skill-card reveal" data-delay="120">
+            <div class="skill-card-top">
+              <div class="skill-badge py-badge" aria-hidden="true">Py</div>
+              <div>
+                <h3 class="skill-name">Python</h3>
+                <span class="level-tag">Beginner</span>
+              </div>
+            </div>
+            <p class="skill-summary">
+              Exploring Python's clean, readable syntax to build logical thinking and write simple,
+              practical scripts step by step.
+            </p>
+            <div class="progress-wrapper">
+              <div class="progress-meta">
+                <span>Current Stage</span>
+                <span class="progress-text">Foundations</span>
+              </div>
+              <div class="progress-track" role="progressbar" aria-valuenow="35" aria-valuemin="0" aria-valuemax="100" aria-label="Python beginner progress">
+                <div class="progress-fill py-fill" data-width="35%"></div>
+              </div>
+            </div>
+            <ul class="topic-list" aria-label="Python focus areas">
+              <li>Basic Syntax</li>
+              <li>Input &amp; Output</li>
+              <li>Conditions &amp; Loops</li>
+              <li>Lists &amp; Strings</li>
+              <li>Functions</li>
+            </ul>
+          </article>
+
+          <!-- HTML, CSS & JavaScript -->
+          <article class="skill-card reveal" data-delay="240">
+            <div class="skill-card-top">
+              <div class="skill-badge web-badge" aria-hidden="true">&lt;/&gt;</div>
+              <div>
+                <h3 class="skill-name">HTML, CSS &amp; JavaScript</h3>
+                <span class="level-tag">Beginner</span>
+              </div>
+            </div>
+            <p class="skill-summary">
+              Building clean, responsive web pages by combining structured HTML, modern CSS styling,
+              and basic interactive JavaScript.
+            </p>
+            <div class="progress-wrapper">
+              <div class="progress-meta">
+                <span>Current Stage</span>
+                <span class="progress-text">Foundations</span>
+              </div>
+              <div class="progress-track" role="progressbar" aria-valuenow="35" aria-valuemin="0" aria-valuemax="100" aria-label="HTML, CSS and JavaScript beginner progress">
+                <div class="progress-fill web-fill" data-width="35%"></div>
+              </div>
+            </div>
+            <ul class="topic-list" aria-label="HTML, CSS and JavaScript focus areas">
+              <li>Semantic HTML</li>
+              <li>CSS Styling &amp; Layout</li>
+              <li>Responsive Design</li>
+              <li>JavaScript Basics</li>
+              <li>DOM Interaction</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="section education" id="education">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Education</span>
+          <h2 class="section-title">Academic background</h2>
+          <p class="section-desc">
+            My educational journey from school to my current undergraduate degree in Tanuku.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <!-- Degree -->
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-top">
+                <div>
+                  <span class="edu-year">2024 – 2027</span>
+                  <h3 class="edu-title">Degree</h3>
+                </div>
+                <span class="edu-badge current">Pursuing Semester 5</span>
+              </div>
+              <p class="edu-institution">Sasi Degree College</p>
+              <div class="edu-meta">
+                <span class="edu-meta-item">
+                  <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                  Tanuku
+                </span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Intermediate -->
+          <article class="timeline-item reveal" data-delay="100">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-top">
+                <div>
+                  <span class="edu-year">2022 – 2024</span>
+                  <h3 class="edu-title">Intermediate (MPC)</h3>
+                </div>
+                <span class="edu-badge score">70.3%</span>
+              </div>
+              <p class="edu-institution">Pragathi Junior College</p>
+              <div class="edu-meta">
+                <span class="edu-meta-item">
+                  <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                  Tanuku
+                </span>
+                <span class="edu-meta-item">Group: MPC</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- School -->
+          <article class="timeline-item reveal" data-delay="200">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-top">
+                <div>
+                  <span class="edu-year">2021 – 2022</span>
+                  <h3 class="edu-title">High School</h3>
+                </div>
+                <span class="edu-badge score">67.6%</span>
+              </div>
+              <p class="edu-institution">Bhashyam High School</p>
+              <div class="edu-meta">
+                <span class="edu-meta-item">
+                  <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                  Tanuku
+                </span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section class="section certifications" id="certifications">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Certifications</span>
+          <h2 class="section-title">Certificates &amp; achievements</h2>
+          <p class="section-desc">
+            Verified assessments and learning credentials I have completed.
+          </p>
+        </div>
+
+        <div class="cert-grid">
+          <article class="cert-card reveal">
+            <div class="cert-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="8" r="6"></circle>
+                <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path>
+              </svg>
+            </div>
+            <div class="cert-content">
+              <div class="cert-top">
+                <h3 class="cert-title">SEBI Investor Awareness Test</h3>
+                <span class="cert-date">Feb 2026</span>
+              </div>
+              <p class="cert-issuer">Issued by <strong>NISM and SEBI</strong></p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Academic Projects Section -->
+    <section class="section projects" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Academic Projects</span>
+          <h2 class="section-title">Mini-projects I've built</h2>
+          <p class="section-desc">
+            Hands-on academic projects created while practicing web development, C, and Python.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="project-card reveal">
+            <div class="project-card-top">
+              <div class="project-icon web-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect width="18" height="14" x="3" y="5" rx="2"></rect>
+                  <path d="M3 10h18"></path>
+                </svg>
+              </div>
+              <span class="project-num">01</span>
+            </div>
+            <h3 class="project-title">Personal Portfolio Website</h3>
+            <p class="project-desc">
+              A clean, responsive personal website created to present my profile, technical skills,
+              education, certifications, and contact details.
+            </p>
+            <ul class="project-tech" aria-label="Technologies used">
+              <li>HTML</li>
+              <li>CSS</li>
+            </ul>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card reveal" data-delay="80">
+            <div class="project-card-top">
+              <div class="project-icon web-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="9" cy="7" r="4"></circle>
+                  <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                </svg>
+              </div>
+              <span class="project-num">02</span>
+            </div>
+            <h3 class="project-title">Student Information Page</h3>
+            <p class="project-desc">
+              A structured web page designed to organize and display student details clearly using
+              semantic sections and clean styling.
+            </p>
+            <ul class="project-tech" aria-label="Technologies used">
+              <li>HTML</li>
+              <li>CSS</li>
+            </ul>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card reveal" data-delay="160">
+            <div class="project-card-top">
+              <div class="project-icon c-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect width="16" height="20" x="4" y="2" rx="2"></rect>
+                  <line x1="8" x2="16" y1="6" y2="6"></line>
+                  <path d="M16 14v4M8 14h.01M12 14h.01M8 18h.01M12 18h.01"></path>
+                </svg>
+              </div>
+              <span class="project-num">03</span>
+            </div>
+            <h3 class="project-title">Simple Calculator</h3>
+            <p class="project-desc">
+              A console-based program built to perform basic arithmetic operations using user input,
+              operators, and conditional statements.
+            </p>
+            <ul class="project-tech" aria-label="Technologies used">
+              <li>C</li>
+            </ul>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="project-card reveal" data-delay="240">
+            <div class="project-card-top">
+              <div class="project-icon py-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                  <path d="M14 2v6h6"></path>
+                  <path d="m9 15 2 2 4-4"></path>
+                </svg>
+              </div>
+              <span class="project-num">04</span>
+            </div>
+            <h3 class="project-title">Student Mark Calculator</h3>
+            <p class="project-desc">
+              A beginner Python program that accepts subject marks from the user and calculates
+              total marks, average, and percentage.
+            </p>
+            <ul class="project-tech" aria-label="Technologies used">
+              <li>Python</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Learning Journey Section -->
+    <section class="section journey" id="journey">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Learning Journey</span>
+          <h2 class="section-title">What I'm working on right now</h2>
+        </div>
+
+        <div class="journey-grid">
+          <article class="journey-card reveal">
+            <div class="journey-step">01</div>
+            <h3>Personal Portfolio Website</h3>
+            <p>
+              This responsive portfolio built with semantic <strong>HTML</strong>, modern
+              <strong>CSS</strong>, and interactive <strong>JavaScript</strong> to introduce myself
+              and track my progress.
+            </p>
+            <span class="journey-tag done">Live Now</span>
+          </article>
+
+          <article class="journey-card reveal" data-delay="80">
+            <div class="journey-step">02</div>
+            <h3>C Logic &amp; Syntax Practice</h3>
+            <p>
+              Practicing beginner C programs covering conditions, loops, patterns, and basic
+              mathematical problem solving.
+            </p>
+            <span class="journey-tag active">In Progress</span>
+          </article>
+
+          <article class="journey-card reveal" data-delay="160">
+            <div class="journey-step">03</div>
+            <h3>Python Beginner Scripts</h3>
+            <p>
+              Writing small, readable Python programs to strengthen fundamentals and prepare for
+              future mini-projects.
+            </p>
+            <span class="journey-tag active">In Progress</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interests Section -->
+    <section class="section interests" id="interests">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Interests</span>
+          <h2 class="section-title">Areas I'm passionate about</h2>
+          <p class="section-desc">
+            The fields and topics that motivate my learning and curiosity in tech.
+          </p>
+        </div>
+
+        <ul class="interests-grid" aria-label="Areas of interest">
+          <li class="interest-card reveal">
+            <span class="interest-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="m18 16 4-4-4-4"></path>
+                <path d="m6 8-4 4 4 4"></path>
+                <path d="m14.5 4-5 16"></path>
+              </svg>
+            </span>
+            <span class="interest-name">Software Development</span>
+          </li>
+
+          <li class="interest-card reveal" data-delay="60">
+            <span class="interest-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"></circle>
+                <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"></path>
+                <path d="M2 12h20"></path>
+              </svg>
+            </span>
+            <span class="interest-name">Web Development</span>
+          </li>
+
+          <li class="interest-card reveal" data-delay="120">
+            <span class="interest-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="4 17 10 11 4 5"></polyline>
+                <line x1="12" x2="20" y1="19" y2="19"></line>
+              </svg>
+            </span>
+            <span class="interest-name">Programming</span>
+          </li>
+
+          <li class="interest-card reveal" data-delay="180">
+            <span class="interest-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect width="18" height="12" x="3" y="4" rx="2"></rect>
+                <line x1="2" x2="22" y1="20" y2="20"></line>
+              </svg>
+            </span>
+            <span class="interest-name">Information Technology</span>
+          </li>
+
+          <li class="interest-card reveal" data-delay="240">
+            <span class="interest-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"></path>
+              </svg>
+            </span>
+            <span class="interest-name">Learning New Technologies</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Strengths Section -->
+    <section class="section strengths" id="strengths">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Strengths</span>
+          <h2 class="section-title">What I bring to the table</h2>
+          <p class="section-desc">
+            Personal qualities that help me learn effectively and work well with others.
+          </p>
+        </div>
+
+        <ul class="strengths-grid" aria-label="Personal strengths">
+          <li class="strength-card reveal">
+            <span class="strength-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+              </svg>
+            </span>
+            <span class="strength-name">Quick Learner</span>
+          </li>
+
+          <li class="strength-card reveal" data-delay="50">
+            <span class="strength-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 5a3 3 0 1 0-5.997.125 4 4 0 0 0-2.526 5.77 4 4 0 0 0 .556 6.588A4 4 0 1 0 12 18Z"></path>
+                <path d="M12 5a3 3 0 1 1 5.997.125 4 4 0 0 1 2.526 5.77 4 4 0 0 1-.556 6.588A4 4 0 1 1 12 18Z"></path>
+                <path d="M12 5v13"></path>
+              </svg>
+            </span>
+            <span class="strength-name">Analytical Problem Solving</span>
+          </li>
+
+          <li class="strength-card reveal" data-delay="100">
+            <span class="strength-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+                <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+              </svg>
+            </span>
+            <span class="strength-name">Teamwork</span>
+          </li>
+
+          <li class="strength-card reveal" data-delay="150">
+            <span class="strength-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+              </svg>
+            </span>
+            <span class="strength-name">Communication</span>
+          </li>
+
+          <li class="strength-card reveal" data-delay="200">
+            <span class="strength-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"></circle>
+                <polyline points="12 6 12 12 16 14"></polyline>
+              </svg>
+            </span>
+            <span class="strength-name">Time Management</span>
+          </li>
+
+          <li class="strength-card reveal" data-delay="250">
+            <span class="strength-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"></path>
+                <path d="M3 3v5h5"></path>
+                <path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16"></path>
+                <path d="M16 16h5v5"></path>
+              </svg>
+            </span>
+            <span class="strength-name">Adaptability</span>
+          </li>
+
+          <li class="strength-card reveal" data-delay="300">
+            <span class="strength-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"></path>
+              </svg>
+            </span>
+            <span class="strength-name">Willingness to Learn</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Contact</span>
+          <h2 class="section-title">Let's connect</h2>
+          <p class="section-desc">
+            Feel free to reach out via email, phone, or the message form below.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-cards reveal">
+            <a href="mailto:pasumarthirishitha@gmail.com" class="contact-card">
+              <div class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                </svg>
+              </div>
+              <div>
+                <span class="contact-label">Email</span>
+                <span class="contact-value break-all">pasumarthirishitha@gmail.com</span>
+              </div>
+            </a>
+
+            <a href="tel:+919848987179" class="contact-card">
+              <div class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                </svg>
+              </div>
+              <div>
+                <span class="contact-label">Phone</span>
+                <span class="contact-value">+91 9848987179</span>
+              </div>
+            </a>
+
+            <div class="contact-card static">
+              <div class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+              </div>
+              <div>
+                <span class="contact-label">Location</span>
+                <span class="contact-value">Tanuku, Andhra Pradesh</span>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form reveal" id="contactForm" data-delay="120" novalidate>
+            <div class="form-group">
+              <label for="senderName">Your Name</label>
+              <input type="text" id="senderName" name="name" placeholder="Enter your name" required />
+            </div>
+
+            <div class="form-group">
+              <label for="senderEmail">Your Email</label>
+              <input type="email" id="senderEmail" name="email" placeholder="you@example.com" required />
+            </div>
+
+            <div class="form-group">
+              <label for="senderMessage">Message</label>
+              <textarea id="senderMessage" name="message" rows="4" placeholder="Write your message here..." required></textarea>
+            </div>
+
+            <p class="form-note" id="formNote">
+              Submitting opens your default email app addressed to <strong>pasumarthirishitha@gmail.com</strong>.
+            </p>
+
+            <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year">2026</span> P.D.S.L. Rishitha. Built with HTML, CSS &amp; JavaScript.</p>
+      <a href="#home" class="back-to-top" aria-label="Back to top">
+        <span>Back to top</span>
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="m18 15-6-6-6 6"></path>
+        </svg>
+      </a>
+    </div>
+  </footer>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
